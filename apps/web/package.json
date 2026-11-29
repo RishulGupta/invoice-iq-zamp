@@ -1,0 +1,35 @@
+{
+    "name":  "invoice-uploader-rishul",
+    "version":  "0.1.0",
+    "private":  true,
+    "scripts":  {
+                    "dev":  "next dev",
+                    "build":  "next build",
+                    "start":  "next start",
+                    "lint":  "eslint .",
+                    "typecheck":  "tsc --noEmit",
+                    "check:tokens":  "node scripts/check-tokens.mjs",
+                    "test:e2e":  "playwright test"
+                },
+    "dependencies":  {
+                         "@ledgic/db-types":  "workspace:*",
+                         "@supabase/ssr":  "^0.12.7",
+                         "@supabase/supabase-js":  "^2.118.0",
+                         "decimal.js":  "^10.6.0",
+                         "lucide-react":  "^1.61.0",
+                         "next":  "^16.4.2",
+                         "react":  "^19.3.1",
+                         "react-dom":  "^19.3.1",
+                         "server-only":  "^0.0.1"
+                     },
+    "devDependencies":  {
+                            "@axe-core/playwright":  "^4.14.0",
+                            "@playwright/test":  "^1.55.0",
+                            "@types/node":  "^22.18.0",
+                            "@types/react":  "^19.1.12",
+                            "@types/react-dom":  "^19.1.9",
+                            "eslint":  "^10.13.0",
+                            "eslint-config-next":  "^16.4.2",
+                            "typescript":  "~6.0.3"
+                        }
+}

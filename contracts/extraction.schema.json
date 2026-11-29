@@ -1,0 +1,1865 @@
+{
+  "additionalProperties": false,
+  "description": "InvoiceExtraction (06 \u00a75.1, flattened remit/bank per the contract).",
+  "properties": {
+    "vendor_name": {
+      "description": "Vendor name as printed",
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "confidence": {
+          "description": "0..1 legibility/unambiguity; 0 when value is null",
+          "title": "Confidence",
+          "type": "number"
+        },
+        "bbox": {
+          "anyOf": [
+            {
+              "additionalProperties": false,
+              "properties": {
+                "page": {
+                  "description": "1-based page index",
+                  "title": "Page",
+                  "type": "integer"
+                },
+                "x": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "X",
+                  "type": "number"
+                },
+                "y": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "Y",
+                  "type": "number"
+                },
+                "w": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "W",
+                  "type": "number"
+                },
+                "h": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "H",
+                  "type": "number"
+                }
+              },
+              "required": [
+                "page",
+                "x",
+                "y",
+                "w",
+                "h"
+              ],
+              "title": "BBox",
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "value",
+        "confidence",
+        "bbox"
+      ],
+      "title": "FieldValue",
+      "type": "object"
+    },
+    "vendor_tax_id": {
+      "description": "Vendor tax identifier / EIN / VAT ID as printed, or null",
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "confidence": {
+          "description": "0..1 legibility/unambiguity; 0 when value is null",
+          "title": "Confidence",
+          "type": "number"
+        },
+        "bbox": {
+          "anyOf": [
+            {
+              "additionalProperties": false,
+              "properties": {
+                "page": {
+                  "description": "1-based page index",
+                  "title": "Page",
+                  "type": "integer"
+                },
+                "x": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "X",
+                  "type": "number"
+                },
+                "y": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "Y",
+                  "type": "number"
+                },
+                "w": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "W",
+                  "type": "number"
+                },
+                "h": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "H",
+                  "type": "number"
+                }
+              },
+              "required": [
+                "page",
+                "x",
+                "y",
+                "w",
+                "h"
+              ],
+              "title": "BBox",
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "value",
+        "confidence",
+        "bbox"
+      ],
+      "title": "FieldValue",
+      "type": "object"
+    },
+    "customer_name": {
+      "description": "Billed customer / buyer entity name as printed, or null",
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "confidence": {
+          "description": "0..1 legibility/unambiguity; 0 when value is null",
+          "title": "Confidence",
+          "type": "number"
+        },
+        "bbox": {
+          "anyOf": [
+            {
+              "additionalProperties": false,
+              "properties": {
+                "page": {
+                  "description": "1-based page index",
+                  "title": "Page",
+                  "type": "integer"
+                },
+                "x": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "X",
+                  "type": "number"
+                },
+                "y": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "Y",
+                  "type": "number"
+                },
+                "w": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "W",
+                  "type": "number"
+                },
+                "h": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "H",
+                  "type": "number"
+                }
+              },
+              "required": [
+                "page",
+                "x",
+                "y",
+                "w",
+                "h"
+              ],
+              "title": "BBox",
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "value",
+        "confidence",
+        "bbox"
+      ],
+      "title": "FieldValue",
+      "type": "object"
+    },
+    "invoice_number": {
+      "description": "Invoice number exactly as printed",
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "confidence": {
+          "description": "0..1 legibility/unambiguity; 0 when value is null",
+          "title": "Confidence",
+          "type": "number"
+        },
+        "bbox": {
+          "anyOf": [
+            {
+              "additionalProperties": false,
+              "properties": {
+                "page": {
+                  "description": "1-based page index",
+                  "title": "Page",
+                  "type": "integer"
+                },
+                "x": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "X",
+                  "type": "number"
+                },
+                "y": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "Y",
+                  "type": "number"
+                },
+                "w": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "W",
+                  "type": "number"
+                },
+                "h": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "H",
+                  "type": "number"
+                }
+              },
+              "required": [
+                "page",
+                "x",
+                "y",
+                "w",
+                "h"
+              ],
+              "title": "BBox",
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "value",
+        "confidence",
+        "bbox"
+      ],
+      "title": "FieldValue",
+      "type": "object"
+    },
+    "invoice_date": {
+      "description": "ISO date YYYY-MM-DD",
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "confidence": {
+          "description": "0..1 legibility/unambiguity; 0 when value is null",
+          "title": "Confidence",
+          "type": "number"
+        },
+        "bbox": {
+          "anyOf": [
+            {
+              "additionalProperties": false,
+              "properties": {
+                "page": {
+                  "description": "1-based page index",
+                  "title": "Page",
+                  "type": "integer"
+                },
+                "x": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "X",
+                  "type": "number"
+                },
+                "y": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "Y",
+                  "type": "number"
+                },
+                "w": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "W",
+                  "type": "number"
+                },
+                "h": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "H",
+                  "type": "number"
+                }
+              },
+              "required": [
+                "page",
+                "x",
+                "y",
+                "w",
+                "h"
+              ],
+              "title": "BBox",
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "value",
+        "confidence",
+        "bbox"
+      ],
+      "title": "FieldValue",
+      "type": "object"
+    },
+    "due_date": {
+      "description": "ISO date YYYY-MM-DD",
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "confidence": {
+          "description": "0..1 legibility/unambiguity; 0 when value is null",
+          "title": "Confidence",
+          "type": "number"
+        },
+        "bbox": {
+          "anyOf": [
+            {
+              "additionalProperties": false,
+              "properties": {
+                "page": {
+                  "description": "1-based page index",
+                  "title": "Page",
+                  "type": "integer"
+                },
+                "x": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "X",
+                  "type": "number"
+                },
+                "y": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "Y",
+                  "type": "number"
+                },
+                "w": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "W",
+                  "type": "number"
+                },
+                "h": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "H",
+                  "type": "number"
+                }
+              },
+              "required": [
+                "page",
+                "x",
+                "y",
+                "w",
+                "h"
+              ],
+              "title": "BBox",
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "value",
+        "confidence",
+        "bbox"
+      ],
+      "title": "FieldValue",
+      "type": "object"
+    },
+    "terms": {
+      "description": "Payment terms, e.g. 'Net 14'",
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "confidence": {
+          "description": "0..1 legibility/unambiguity; 0 when value is null",
+          "title": "Confidence",
+          "type": "number"
+        },
+        "bbox": {
+          "anyOf": [
+            {
+              "additionalProperties": false,
+              "properties": {
+                "page": {
+                  "description": "1-based page index",
+                  "title": "Page",
+                  "type": "integer"
+                },
+                "x": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "X",
+                  "type": "number"
+                },
+                "y": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "Y",
+                  "type": "number"
+                },
+                "w": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "W",
+                  "type": "number"
+                },
+                "h": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "H",
+                  "type": "number"
+                }
+              },
+              "required": [
+                "page",
+                "x",
+                "y",
+                "w",
+                "h"
+              ],
+              "title": "BBox",
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "value",
+        "confidence",
+        "bbox"
+      ],
+      "title": "FieldValue",
+      "type": "object"
+    },
+    "po_reference": {
+      "description": "Purchase order reference as printed, e.g. 'PO-RS-1866'",
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "confidence": {
+          "description": "0..1 legibility/unambiguity; 0 when value is null",
+          "title": "Confidence",
+          "type": "number"
+        },
+        "bbox": {
+          "anyOf": [
+            {
+              "additionalProperties": false,
+              "properties": {
+                "page": {
+                  "description": "1-based page index",
+                  "title": "Page",
+                  "type": "integer"
+                },
+                "x": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "X",
+                  "type": "number"
+                },
+                "y": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "Y",
+                  "type": "number"
+                },
+                "w": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "W",
+                  "type": "number"
+                },
+                "h": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "H",
+                  "type": "number"
+                }
+              },
+              "required": [
+                "page",
+                "x",
+                "y",
+                "w",
+                "h"
+              ],
+              "title": "BBox",
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "value",
+        "confidence",
+        "bbox"
+      ],
+      "title": "FieldValue",
+      "type": "object"
+    },
+    "subtotal": {
+      "description": "Decimal string, e.g. '491.60' (no currency symbol, no thousands separators)",
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "confidence": {
+          "description": "0..1 legibility/unambiguity; 0 when value is null",
+          "title": "Confidence",
+          "type": "number"
+        },
+        "bbox": {
+          "anyOf": [
+            {
+              "additionalProperties": false,
+              "properties": {
+                "page": {
+                  "description": "1-based page index",
+                  "title": "Page",
+                  "type": "integer"
+                },
+                "x": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "X",
+                  "type": "number"
+                },
+                "y": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "Y",
+                  "type": "number"
+                },
+                "w": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "W",
+                  "type": "number"
+                },
+                "h": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "H",
+                  "type": "number"
+                }
+              },
+              "required": [
+                "page",
+                "x",
+                "y",
+                "w",
+                "h"
+              ],
+              "title": "BBox",
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "value",
+        "confidence",
+        "bbox"
+      ],
+      "title": "FieldValue",
+      "type": "object"
+    },
+    "discount": {
+      "description": "Invoice-level discount amount as positive decimal string (e.g. '25.00'), or null",
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "confidence": {
+          "description": "0..1 legibility/unambiguity; 0 when value is null",
+          "title": "Confidence",
+          "type": "number"
+        },
+        "bbox": {
+          "anyOf": [
+            {
+              "additionalProperties": false,
+              "properties": {
+                "page": {
+                  "description": "1-based page index",
+                  "title": "Page",
+                  "type": "integer"
+                },
+                "x": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "X",
+                  "type": "number"
+                },
+                "y": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "Y",
+                  "type": "number"
+                },
+                "w": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "W",
+                  "type": "number"
+                },
+                "h": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "H",
+                  "type": "number"
+                }
+              },
+              "required": [
+                "page",
+                "x",
+                "y",
+                "w",
+                "h"
+              ],
+              "title": "BBox",
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "value",
+        "confidence",
+        "bbox"
+      ],
+      "title": "FieldValue",
+      "type": "object"
+    },
+    "tax": {
+      "description": "Decimal string",
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "confidence": {
+          "description": "0..1 legibility/unambiguity; 0 when value is null",
+          "title": "Confidence",
+          "type": "number"
+        },
+        "bbox": {
+          "anyOf": [
+            {
+              "additionalProperties": false,
+              "properties": {
+                "page": {
+                  "description": "1-based page index",
+                  "title": "Page",
+                  "type": "integer"
+                },
+                "x": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "X",
+                  "type": "number"
+                },
+                "y": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "Y",
+                  "type": "number"
+                },
+                "w": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "W",
+                  "type": "number"
+                },
+                "h": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "H",
+                  "type": "number"
+                }
+              },
+              "required": [
+                "page",
+                "x",
+                "y",
+                "w",
+                "h"
+              ],
+              "title": "BBox",
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "value",
+        "confidence",
+        "bbox"
+      ],
+      "title": "FieldValue",
+      "type": "object"
+    },
+    "freight": {
+      "description": "Decimal string",
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "confidence": {
+          "description": "0..1 legibility/unambiguity; 0 when value is null",
+          "title": "Confidence",
+          "type": "number"
+        },
+        "bbox": {
+          "anyOf": [
+            {
+              "additionalProperties": false,
+              "properties": {
+                "page": {
+                  "description": "1-based page index",
+                  "title": "Page",
+                  "type": "integer"
+                },
+                "x": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "X",
+                  "type": "number"
+                },
+                "y": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "Y",
+                  "type": "number"
+                },
+                "w": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "W",
+                  "type": "number"
+                },
+                "h": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "H",
+                  "type": "number"
+                }
+              },
+              "required": [
+                "page",
+                "x",
+                "y",
+                "w",
+                "h"
+              ],
+              "title": "BBox",
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "value",
+        "confidence",
+        "bbox"
+      ],
+      "title": "FieldValue",
+      "type": "object"
+    },
+    "total": {
+      "description": "Decimal string",
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "confidence": {
+          "description": "0..1 legibility/unambiguity; 0 when value is null",
+          "title": "Confidence",
+          "type": "number"
+        },
+        "bbox": {
+          "anyOf": [
+            {
+              "additionalProperties": false,
+              "properties": {
+                "page": {
+                  "description": "1-based page index",
+                  "title": "Page",
+                  "type": "integer"
+                },
+                "x": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "X",
+                  "type": "number"
+                },
+                "y": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "Y",
+                  "type": "number"
+                },
+                "w": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "W",
+                  "type": "number"
+                },
+                "h": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "H",
+                  "type": "number"
+                }
+              },
+              "required": [
+                "page",
+                "x",
+                "y",
+                "w",
+                "h"
+              ],
+              "title": "BBox",
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "value",
+        "confidence",
+        "bbox"
+      ],
+      "title": "FieldValue",
+      "type": "object"
+    },
+    "currency": {
+      "description": "ISO 4217 code, e.g. 'USD'",
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "confidence": {
+          "description": "0..1 legibility/unambiguity; 0 when value is null",
+          "title": "Confidence",
+          "type": "number"
+        },
+        "bbox": {
+          "anyOf": [
+            {
+              "additionalProperties": false,
+              "properties": {
+                "page": {
+                  "description": "1-based page index",
+                  "title": "Page",
+                  "type": "integer"
+                },
+                "x": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "X",
+                  "type": "number"
+                },
+                "y": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "Y",
+                  "type": "number"
+                },
+                "w": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "W",
+                  "type": "number"
+                },
+                "h": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "H",
+                  "type": "number"
+                }
+              },
+              "required": [
+                "page",
+                "x",
+                "y",
+                "w",
+                "h"
+              ],
+              "title": "BBox",
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "value",
+        "confidence",
+        "bbox"
+      ],
+      "title": "FieldValue",
+      "type": "object"
+    },
+    "remit_to_name": {
+      "description": "Remit-to name",
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "confidence": {
+          "description": "0..1 legibility/unambiguity; 0 when value is null",
+          "title": "Confidence",
+          "type": "number"
+        },
+        "bbox": {
+          "anyOf": [
+            {
+              "additionalProperties": false,
+              "properties": {
+                "page": {
+                  "description": "1-based page index",
+                  "title": "Page",
+                  "type": "integer"
+                },
+                "x": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "X",
+                  "type": "number"
+                },
+                "y": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "Y",
+                  "type": "number"
+                },
+                "w": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "W",
+                  "type": "number"
+                },
+                "h": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "H",
+                  "type": "number"
+                }
+              },
+              "required": [
+                "page",
+                "x",
+                "y",
+                "w",
+                "h"
+              ],
+              "title": "BBox",
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "value",
+        "confidence",
+        "bbox"
+      ],
+      "title": "FieldValue",
+      "type": "object"
+    },
+    "remit_to_address": {
+      "description": "Remit-to address, single line",
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "confidence": {
+          "description": "0..1 legibility/unambiguity; 0 when value is null",
+          "title": "Confidence",
+          "type": "number"
+        },
+        "bbox": {
+          "anyOf": [
+            {
+              "additionalProperties": false,
+              "properties": {
+                "page": {
+                  "description": "1-based page index",
+                  "title": "Page",
+                  "type": "integer"
+                },
+                "x": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "X",
+                  "type": "number"
+                },
+                "y": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "Y",
+                  "type": "number"
+                },
+                "w": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "W",
+                  "type": "number"
+                },
+                "h": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "H",
+                  "type": "number"
+                }
+              },
+              "required": [
+                "page",
+                "x",
+                "y",
+                "w",
+                "h"
+              ],
+              "title": "BBox",
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "value",
+        "confidence",
+        "bbox"
+      ],
+      "title": "FieldValue",
+      "type": "object"
+    },
+    "bank_routing": {
+      "description": "Bank routing number (digits only)",
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "confidence": {
+          "description": "0..1 legibility/unambiguity; 0 when value is null",
+          "title": "Confidence",
+          "type": "number"
+        },
+        "bbox": {
+          "anyOf": [
+            {
+              "additionalProperties": false,
+              "properties": {
+                "page": {
+                  "description": "1-based page index",
+                  "title": "Page",
+                  "type": "integer"
+                },
+                "x": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "X",
+                  "type": "number"
+                },
+                "y": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "Y",
+                  "type": "number"
+                },
+                "w": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "W",
+                  "type": "number"
+                },
+                "h": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "H",
+                  "type": "number"
+                }
+              },
+              "required": [
+                "page",
+                "x",
+                "y",
+                "w",
+                "h"
+              ],
+              "title": "BBox",
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "value",
+        "confidence",
+        "bbox"
+      ],
+      "title": "FieldValue",
+      "type": "object"
+    },
+    "bank_account": {
+      "description": "Bank account number (digits only)",
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "confidence": {
+          "description": "0..1 legibility/unambiguity; 0 when value is null",
+          "title": "Confidence",
+          "type": "number"
+        },
+        "bbox": {
+          "anyOf": [
+            {
+              "additionalProperties": false,
+              "properties": {
+                "page": {
+                  "description": "1-based page index",
+                  "title": "Page",
+                  "type": "integer"
+                },
+                "x": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "X",
+                  "type": "number"
+                },
+                "y": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "Y",
+                  "type": "number"
+                },
+                "w": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "W",
+                  "type": "number"
+                },
+                "h": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "H",
+                  "type": "number"
+                }
+              },
+              "required": [
+                "page",
+                "x",
+                "y",
+                "w",
+                "h"
+              ],
+              "title": "BBox",
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "value",
+        "confidence",
+        "bbox"
+      ],
+      "title": "FieldValue",
+      "type": "object"
+    },
+    "bank_iban": {
+      "description": "IBAN or SWIFT/BIC identifier as printed, or null",
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "confidence": {
+          "description": "0..1 legibility/unambiguity; 0 when value is null",
+          "title": "Confidence",
+          "type": "number"
+        },
+        "bbox": {
+          "anyOf": [
+            {
+              "additionalProperties": false,
+              "properties": {
+                "page": {
+                  "description": "1-based page index",
+                  "title": "Page",
+                  "type": "integer"
+                },
+                "x": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "X",
+                  "type": "number"
+                },
+                "y": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "Y",
+                  "type": "number"
+                },
+                "w": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "W",
+                  "type": "number"
+                },
+                "h": {
+                  "description": "normalized 0..1 of rendered page",
+                  "title": "H",
+                  "type": "number"
+                }
+              },
+              "required": [
+                "page",
+                "x",
+                "y",
+                "w",
+                "h"
+              ],
+              "title": "BBox",
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "value",
+        "confidence",
+        "bbox"
+      ],
+      "title": "FieldValue",
+      "type": "object"
+    },
+    "lines": {
+      "description": "One entry per printed line, in order; fees are lines too.",
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "description": {
+            "description": "Line description exactly as printed",
+            "additionalProperties": false,
+            "properties": {
+              "value": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Value"
+              },
+              "confidence": {
+                "description": "0..1 legibility/unambiguity; 0 when value is null",
+                "title": "Confidence",
+                "type": "number"
+              },
+              "bbox": {
+                "anyOf": [
+                  {
+                    "additionalProperties": false,
+                    "properties": {
+                      "page": {
+                        "description": "1-based page index",
+                        "title": "Page",
+                        "type": "integer"
+                      },
+                      "x": {
+                        "description": "normalized 0..1 of rendered page",
+                        "title": "X",
+                        "type": "number"
+                      },
+                      "y": {
+                        "description": "normalized 0..1 of rendered page",
+                        "title": "Y",
+                        "type": "number"
+                      },
+                      "w": {
+                        "description": "normalized 0..1 of rendered page",
+                        "title": "W",
+                        "type": "number"
+                      },
+                      "h": {
+                        "description": "normalized 0..1 of rendered page",
+                        "title": "H",
+                        "type": "number"
+                      }
+                    },
+                    "required": [
+                      "page",
+                      "x",
+                      "y",
+                      "w",
+                      "h"
+                    ],
+                    "title": "BBox",
+                    "type": "object"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "value",
+              "confidence",
+              "bbox"
+            ],
+            "title": "FieldValue",
+            "type": "object"
+          },
+          "qty": {
+            "description": "Decimal string",
+            "additionalProperties": false,
+            "properties": {
+              "value": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Value"
+              },
+              "confidence": {
+                "description": "0..1 legibility/unambiguity; 0 when value is null",
+                "title": "Confidence",
+                "type": "number"
+              },
+              "bbox": {
+                "anyOf": [
+                  {
+                    "additionalProperties": false,
+                    "properties": {
+                      "page": {
+                        "description": "1-based page index",
+                        "title": "Page",
+                        "type": "integer"
+                      },
+                      "x": {
+                        "description": "normalized 0..1 of rendered page",
+                        "title": "X",
+                        "type": "number"
+                      },
+                      "y": {
+                        "description": "normalized 0..1 of rendered page",
+                        "title": "Y",
+                        "type": "number"
+                      },
+                      "w": {
+                        "description": "normalized 0..1 of rendered page",
+                        "title": "W",
+                        "type": "number"
+                      },
+                      "h": {
+                        "description": "normalized 0..1 of rendered page",
+                        "title": "H",
+                        "type": "number"
+                      }
+                    },
+                    "required": [
+                      "page",
+                      "x",
+                      "y",
+                      "w",
+                      "h"
+                    ],
+                    "title": "BBox",
+                    "type": "object"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "value",
+              "confidence",
+              "bbox"
+            ],
+            "title": "FieldValue",
+            "type": "object"
+          },
+          "uom": {
+            "description": "Unit of measure copied literally (lb, cs, ea, gal)",
+            "additionalProperties": false,
+            "properties": {
+              "value": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Value"
+              },
+              "confidence": {
+                "description": "0..1 legibility/unambiguity; 0 when value is null",
+                "title": "Confidence",
+                "type": "number"
+              },
+              "bbox": {
+                "anyOf": [
+                  {
+                    "additionalProperties": false,
+                    "properties": {
+                      "page": {
+                        "description": "1-based page index",
+                        "title": "Page",
+                        "type": "integer"
+                      },
+                      "x": {
+                        "description": "normalized 0..1 of rendered page",
+                        "title": "X",
+                        "type": "number"
+                      },
+                      "y": {
+                        "description": "normalized 0..1 of rendered page",
+                        "title": "Y",
+                        "type": "number"
+                      },
+                      "w": {
+                        "description": "normalized 0..1 of rendered page",
+                        "title": "W",
+                        "type": "number"
+                      },
+                      "h": {
+                        "description": "normalized 0..1 of rendered page",
+                        "title": "H",
+                        "type": "number"
+                      }
+                    },
+                    "required": [
+                      "page",
+                      "x",
+                      "y",
+                      "w",
+                      "h"
+                    ],
+                    "title": "BBox",
+                    "type": "object"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "value",
+              "confidence",
+              "bbox"
+            ],
+            "title": "FieldValue",
+            "type": "object"
+          },
+          "unit_price": {
+            "description": "Decimal string (up to 4 dp)",
+            "additionalProperties": false,
+            "properties": {
+              "value": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Value"
+              },
+              "confidence": {
+                "description": "0..1 legibility/unambiguity; 0 when value is null",
+                "title": "Confidence",
+                "type": "number"
+              },
+              "bbox": {
+                "anyOf": [
+                  {
+                    "additionalProperties": false,
+                    "properties": {
+                      "page": {
+                        "description": "1-based page index",
+                        "title": "Page",
+                        "type": "integer"
+                      },
+                      "x": {
+                        "description": "normalized 0..1 of rendered page",
+                        "title": "X",
+                        "type": "number"
+                      },
+                      "y": {
+                        "description": "normalized 0..1 of rendered page",
+                        "title": "Y",
+                        "type": "number"
+                      },
+                      "w": {
+                        "description": "normalized 0..1 of rendered page",
+                        "title": "W",
+                        "type": "number"
+                      },
+                      "h": {
+                        "description": "normalized 0..1 of rendered page",
+                        "title": "H",
+                        "type": "number"
+                      }
+                    },
+                    "required": [
+                      "page",
+                      "x",
+                      "y",
+                      "w",
+                      "h"
+                    ],
+                    "title": "BBox",
+                    "type": "object"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "value",
+              "confidence",
+              "bbox"
+            ],
+            "title": "FieldValue",
+            "type": "object"
+          },
+          "amount": {
+            "description": "Decimal string",
+            "additionalProperties": false,
+            "properties": {
+              "value": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Value"
+              },
+              "confidence": {
+                "description": "0..1 legibility/unambiguity; 0 when value is null",
+                "title": "Confidence",
+                "type": "number"
+              },
+              "bbox": {
+                "anyOf": [
+                  {
+                    "additionalProperties": false,
+                    "properties": {
+                      "page": {
+                        "description": "1-based page index",
+                        "title": "Page",
+                        "type": "integer"
+                      },
+                      "x": {
+                        "description": "normalized 0..1 of rendered page",
+                        "title": "X",
+                        "type": "number"
+                      },
+                      "y": {
+                        "description": "normalized 0..1 of rendered page",
+                        "title": "Y",
+                        "type": "number"
+                      },
+                      "w": {
+                        "description": "normalized 0..1 of rendered page",
+                        "title": "W",
+                        "type": "number"
+                      },
+                      "h": {
+                        "description": "normalized 0..1 of rendered page",
+                        "title": "H",
+                        "type": "number"
+                      }
+                    },
+                    "required": [
+                      "page",
+                      "x",
+                      "y",
+                      "w",
+                      "h"
+                    ],
+                    "title": "BBox",
+                    "type": "object"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "value",
+              "confidence",
+              "bbox"
+            ],
+            "title": "FieldValue",
+            "type": "object"
+          }
+        },
+        "required": [
+          "description",
+          "qty",
+          "uom",
+          "unit_price",
+          "amount"
+        ],
+        "title": "ExtractedLine",
+        "type": "object"
+      },
+      "title": "Lines",
+      "type": "array"
+    },
+    "document_type": {
+      "enum": [
+        "invoice",
+        "credit_memo",
+        "statement",
+        "other"
+      ],
+      "title": "Document Type",
+      "type": "string"
+    },
+    "multiple_invoices_detected": {
+      "title": "Multiple Invoices Detected",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "vendor_name",
+    "vendor_tax_id",
+    "customer_name",
+    "invoice_number",
+    "invoice_date",
+    "due_date",
+    "terms",
+    "po_reference",
+    "subtotal",
+    "discount",
+    "tax",
+    "freight",
+    "total",
+    "currency",
+    "remit_to_name",
+    "remit_to_address",
+    "bank_routing",
+    "bank_account",
+    "bank_iban",
+    "lines",
+    "document_type",
+    "multiple_invoices_detected"
+  ],
+  "title": "ExtractionResult",
+  "type": "object"
+}

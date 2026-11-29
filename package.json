@@ -1,0 +1,27 @@
+{
+    "name":  "invoice-uploader-rishul-workspace",
+    "private":  true,
+    "version":  "0.1.0",
+    "description":  "Open-source accounts-payable automation: AI extraction, three-way match, agents, RAG and MCP.",
+    "license":  "MIT",
+    "packageManager":  "pnpm@9.15.0",
+    "engines":  {
+                    "node":  "\u003e=22"
+                },
+    "scripts":  {
+                    "dev":  "pnpm --filter invoice-uploader-rishul dev",
+                    "build":  "pnpm --filter invoice-uploader-rishul build",
+                    "lint":  "pnpm -r lint",
+                    "typecheck":  "pnpm -r typecheck",
+                    "test:e2e":  "pnpm --filter invoice-uploader-rishul test:e2e",
+                    "db:start":  "npx supabase@latest start",
+                    "db:reset":  "npx supabase@latest db reset",
+                    "db:test":  "npx supabase@latest test db",
+                    "db:types":  "npx supabase@latest gen types typescript --local \u003e packages/db-types/src/database.ts"
+                },
+    "pnpm":  {
+                 "overrides":  {
+                                   "postcss":  "8.5.28"
+                               }
+             }
+}

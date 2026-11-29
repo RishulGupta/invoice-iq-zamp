@@ -1,0 +1,11 @@
+/tools/
+/docs/
+/supabase/
+/_reference_repos/
+/cookies.txt
+/test_output.html
+**/.env
+**/.env.*
+**/.venv
+**/node_modules
+**/.next
