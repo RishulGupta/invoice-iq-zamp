@@ -118,6 +118,8 @@
 
 ## PS-1 single-page demo
 
+- Added samples 08–10 to the reviewer homepage and revised the five-minute recording script. The local parser recovered the unknown PO reference in 08 and left the omitted PO reference and invoice date empty in 09 and 10.
+
 - The reviewer workspace has a five-stage progress overview driven by recorded events, direct navigation to the selected run, and search across recent runs. The ten supplemental QA PDFs and checklist are in `tools/corpus/fixtures/qa-invoices`. The production build and typecheck passed. The browser rehearsal was blocked at localhost navigation.
 
 - The reviewer home page now shows the decision and amounts first, followed by recorded stage activity and persisted line-match evidence. The three bundled PDFs use the normal upload route. History can be filtered by posted and review outcomes.

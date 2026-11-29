@@ -21,6 +21,24 @@ test("home opens without a sign-in and validates a selected file", async ({ page
   await expect(process).toBeEnabled();
 });
 
+test("procurement and missing-date samples load as actual PDFs", async ({ page }) => {
+  await page.goto("/");
+  const samples = [
+    ["Unknown PO reference", "08-unknown-po-reference.pdf"],
+    ["PO number omitted", "09-po-number-omitted.pdf"],
+    ["Missing invoice date", "10-missing-invoice-date.pdf"],
+  ] as const;
+
+  for (const [name, filename] of samples) {
+    const loaded = page.waitForResponse((response) => response.url().endsWith("/samples/" + filename));
+    await page.getByRole("button", { name, exact: true }).click();
+    const response = await loaded;
+    expect(response.ok()).toBe(true);
+    expect((await response.body()).subarray(0, 5).toString()).toBe("%PDF-");
+    await expect(page.getByText(filename, { exact: true })).toBeVisible();
+  }
+});
+
 test("live PS-1 demo produces the four expected outcomes", async ({ page, request }) => {
   test.skip(process.env.E2E_LIVE_DEMO !== "true", "Requires a running, seeded Supabase and Core");
   test.setTimeout(180_000);

@@ -73,6 +73,8 @@ Maps Zamp's PS-1 case study & official business workflow references (`ai-agents-
 | Happy path and 2-4 edge cases | Sample PDFs and duplicate replay in the README | Inputs cover a PO/receipt match, rate variance, a missing invoice number, and duplicate delivery. |
 
 The reviewer UI surfaces a live timeline, expandable extraction evidence, a line-by-line PO or contract rate comparison, and run-history filters. Bundled sample PDFs use the same upload flow as user-selected files.
+
+Samples 08, 09 and 10 are selectable from the reviewer homepage. They show an unknown PO reference, an omitted PO reference and a missing required invoice date, respectively. The walkthrough in [VIDEO_SCRIPT.md](VIDEO_SCRIPT.md) explains the evidence to show during a live run.
 The processing overview reads recorded run state and events. Reviewers can find a recent run by invoice, vendor, PO, or run number. The additional manual QA invoices are in `tools/corpus/fixtures/qa-invoices`.
 
 The one-project Vercel entry point is `vercel.json`. The signed demo advancement endpoint uses the existing row claim and stage engine. Verification includes signed request handling and a pending hosted smoke test of the packaged invoices.
