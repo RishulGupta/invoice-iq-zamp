@@ -30,9 +30,6 @@ type RunDetail = {
 };
 
 const samples = [
-  { title: "Matched invoice", filename: "01-matched.pdf" },
-  { title: "Price variance", filename: "02-price-variance.pdf" },
-  { title: "Missing invoice number", filename: "03-missing-number.pdf" },
   { title: "Unknown PO reference", filename: "08-unknown-po-reference.pdf" },
   { title: "PO number omitted", filename: "09-po-number-omitted.pdf" },
   { title: "Missing invoice date", filename: "10-missing-invoice-date.pdf" },

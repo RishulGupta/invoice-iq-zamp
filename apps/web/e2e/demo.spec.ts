@@ -16,8 +16,11 @@ test("home opens without a sign-in and validates a selected file", async ({ page
   await process.click();
   await expect(page.getByText("Choose a PDF, JPG, PNG or WebP file between 1 byte and 4 MB.")).toBeVisible();
 
-  await page.getByRole("button", { name: "Matched invoice", exact: true }).click();
-  await expect(page.getByText("01-matched.pdf", { exact: true })).toBeVisible();
+  for (const oldSample of ["Matched invoice", "Price variance", "Missing invoice number"]) {
+    await expect(page.getByRole("button", { name: oldSample, exact: true })).toHaveCount(0);
+  }
+  await page.getByRole("button", { name: "Unknown PO reference", exact: true }).click();
+  await expect(page.getByText("08-unknown-po-reference.pdf", { exact: true })).toBeVisible();
   await expect(process).toBeEnabled();
 });
 
