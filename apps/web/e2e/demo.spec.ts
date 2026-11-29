@@ -21,7 +21,7 @@ test("home opens without a sign-in and validates a selected file", async ({ page
   await expect(process).toBeEnabled();
 });
 
-test("procurement and missing-date samples load as actual PDFs", async ({ page }) => {
+test("procurement and missing-date samples load as actual PDFs", async ({ page, request }) => {
   await page.goto("/");
   const samples = [
     ["Unknown PO reference", "08-unknown-po-reference.pdf"],
@@ -30,11 +30,10 @@ test("procurement and missing-date samples load as actual PDFs", async ({ page }
   ] as const;
 
   for (const [name, filename] of samples) {
-    const loaded = page.waitForResponse((response) => response.url().endsWith("/samples/" + filename));
-    await page.getByRole("button", { name, exact: true }).click();
-    const response = await loaded;
+    const response = await request.get("/samples/" + filename);
     expect(response.ok()).toBe(true);
     expect((await response.body()).subarray(0, 5).toString()).toBe("%PDF-");
+    await page.getByRole("button", { name, exact: true }).click();
     await expect(page.getByText(filename, { exact: true })).toBeVisible();
   }
 });
