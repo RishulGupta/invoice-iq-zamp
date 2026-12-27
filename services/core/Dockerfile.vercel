@@ -1,4 +1,4 @@
-FROM python:3.12-slim-bookworm
+FROM python:3.15-slim-bookworm
 
 # OpenCV loads these libraries when RapidOCR processes a scan or image.
 RUN apt-get update \
